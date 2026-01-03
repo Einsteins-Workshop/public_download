@@ -1,0 +1,8 @@
+uuid: c35228dd-9c43-41c2-baae-e6653f8dde69
+name: MaxT2
+primary-group: admin
+permissions:
+- luckperms.*
+- plugman.*
+parents:
+- admin

@@ -1,0 +1,85 @@
+variables:
+  {nodamage} = false
+
+command /damage <text=help>:
+  description: Configure server-wide damage settings.
+  usage: /damage [on|off|status|toggle|help]
+  trigger:
+    if arg 1 is "on":
+      make the command sender execute command "/damageon"
+    else if arg 1 is "off":
+      make the command sender execute command "/damageoff"
+    else if arg 1 is "status":
+      make the command sender execute command "/damagestatus"
+    else if arg 1 is "toggle":
+      make the command sender execute command "/damagetoggle"
+    else if arg 1 is "help":
+      make the command sender execute command "/damagehelp"
+    else:
+      send "&b[NoDamage]&r Command ""&6%arg-1%&r"" &4not recognized&r." to the command sender
+      make the command sender execute command "/damagehelp"
+
+command /damagehelp:
+  description: Show help information for NoDamage script
+  trigger:
+    send "&6NoDamage&b script help:" to player
+    send "  &b/damage &6on&r     -- Enable damage server-wide" to the command sender
+    send "  &b/damage &6off&r    -- Disable damage server-wide" to the command sender
+    send "  &b/damage &6status&r -- Show current setting" to the command sender
+    send "  &b/damage &6toggle&r -- Switch between on and off" to the command sender
+    send "  &b/damage &6[help]&r -- Show this help message" to the command sender
+
+command /damagestatus:
+  description: Show current NoDamage status to user
+  trigger:
+    if {nodamage} is true:
+      send "&bDamage is &6disabled&b." to the command sender
+    else:
+      send "&bDamage is &6enabled&b." to the command sender
+
+command /damageon:
+  description: Allow damage to players and entities.
+  permission: op
+  permission message: You don't have permission to run that command.
+  trigger:
+    if {nodamage} is true:
+      set {nodamage} to false
+      broadcast "%executor% called /damageon. &bDamage is now &6enabled&b."
+    else:
+      loop all players:
+        if the loop-player has permission "op":
+          send "%executor% called /damageon, but &bdamage is already enabled." to the loop-player
+
+command /damageoff:
+  description: Disable all damage to players and entities.
+  permission: op
+  permission message: You don't have permission to run that command.
+  trigger:
+    if {nodamage} is true:
+      loop all players:
+        if loop-player has permission "op":
+          send "%executor% called /damageoff, but &bdamage is already disabled." to loop-player
+    else:
+      set {nodamage} to true
+      broadcast "%executor% called /damageoff. &bDamage is now &6disabled&b."
+
+command /damagetoggle:
+  description: Toggle damage on or off.
+  permission: op
+  permission message: You don't have permission to run that command.
+  trigger:
+    if {nodamage} is true:
+      set {nodamage} to false
+      broadcast "%executor% called /damagetoggle. &bDamage is now &6enabled&b."
+    else:
+      set {nodamage} to true
+      broadcast "%executor% called /damagetoggle. &bDamage is now &6disabled&b."
+
+on damage:
+  if {nodamage} is true:
+    # These items are entities and need to be damageable for normal operation
+    if the victim is not any minecart or falling block or any boat or item frame or armor stand:
+      # Void needs to cause damage so players don't get stuck
+      if the damage cause is not void:
+        cancel event
+

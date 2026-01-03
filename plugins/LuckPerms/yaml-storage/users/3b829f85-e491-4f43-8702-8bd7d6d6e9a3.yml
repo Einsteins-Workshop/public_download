@@ -1,0 +1,7 @@
+uuid: 3b829f85-e491-4f43-8702-8bd7d6d6e9a3
+name: Kauria
+primary-group: default
+permissions:
+- minecraft.*
+parents:
+- admin

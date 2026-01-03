@@ -1,0 +1,39 @@
+# This is a world configuration file for Paper.
+# This file may start empty but can be filled with settings to override ones in the config/paper-world-defaults.yml
+# 
+# World: jailworld (minecraft:jailworld)
+
+_version: 30
+chunks:
+  auto-save-interval: -1
+  entity-per-chunk-save-limit:
+    arrow: 0
+    ender_pearl: 0
+    experience_orb: 0
+    snowball: 0
+  fixed-chunk-inhabited-time: 0
+  max-auto-save-chunks-per-tick: 8
+  prevent-moving-into-unloaded-chunks: true
+entities:
+  spawning:
+    spawn-limits:
+      ambient: 0
+      axolotls: 0
+      creature: 0
+      monster: 0
+      underground_water_creature: 0
+      water_ambient: 0
+      water_creature: 0
+    wandering-trader:
+      spawn-chance-failure-increment: 25
+      spawn-chance-max: 0
+      spawn-chance-min: 0
+      spawn-day-length: 24000
+      spawn-minute-length: 1200
+    wateranimal-spawn-height:
+      maximum: default
+      minimum: default
+environment:
+  disable-thunder: true
+spawn:
+  keep-spawn-loaded: false

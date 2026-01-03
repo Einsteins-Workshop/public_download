@@ -1,0 +1,29 @@
+name: user
+permissions:
+- multiverse.portal.access.*
+- autopickup.admin.*:
+    value: false
+- multiverse.access.*
+- autopickup.pickup.entities
+- autopickup.pickup.entities.autoenabled
+- autopickup.pickup.mined
+- autopickup.pickup.mined.autoenabled
+- autopickup.pickup.mined.autosmelt:
+    value: false
+- autopickup.pickup.mined.autosmelt.autoenabled:
+    value: false
+- bukkit:
+    value: false
+- bukkit.broadcast:
+    value: false
+- bukkit.command:
+    value: false
+- bukkit.command.help
+- chatcontrol.notify
+- griefprevention.user
+- multiverse.core.spawn.self
+- multiverse.teleport.self.hubWorld
+- petmaster
+- tg.user
+parents:
+- user

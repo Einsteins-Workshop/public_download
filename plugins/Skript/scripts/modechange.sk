@@ -1,0 +1,29 @@
+command /survival:
+  description: Set player mode to survival
+  # permission: op
+  # permission message: You don't have permission to run that command.
+  trigger:
+    execute console command "/gamemode survival %player%"
+
+command /creative:
+  description: Set player mode to creative
+  # permission: op
+  # permission message: You don't have permission to run that command.
+  trigger:
+    execute console command "/gamemode creative %player%"
+
+on join:
+  wait 5 ticks
+  send "Welcome to Minecraft Escape Rooms!"
+  if player's gamemode is survival:
+    send "You are in §6survival§r mode. Press 'T' then §b§n<cmd:/creative>click here§r to switch to creative." to player
+  if player's gamemode is creative:
+    send "You are in §6creative§r mode. Press 'T' then §b§n<cmd:/survival>click here§r to switch to survival." to player
+
+on gamemode change to creative: 
+  wait 5 ticks
+  send "In §6creative§r mode. §b§n<cmd:/survival>Switch to survival§r." to player
+
+on gamemode change to survival: 
+  wait 5 ticks
+  send "In §6survival§r mode. §b§n<cmd:/creative>Switch to creative§r." to player

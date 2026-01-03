@@ -1,0 +1,13 @@
+variables:
+    {BOTTOM_LAYER} = -64
+
+# Disallow breaking the bottom layer of rock
+on break:
+  if the altitude of the block is less than {BOTTOM_LAYER} + 1:
+    cancel event
+
+# Go back to spawn if a player manages to fall into the void
+on damage of a player:
+  if the damage cause is void:
+    cancel the event
+    teleport the victim to the world's spawn

@@ -1,0 +1,16 @@
+name: teacher
+permissions:
+- autopickup.admin:
+    value: false
+- autopickup.admin.notifyupdate:
+    value: false
+- autopickup.pickup.entities
+- autopickup.pickup.mined
+- autopickup.pickup.mined.autosmelt
+- displayname.Teacher
+- weight.5
+parents:
+- user
+prefixes:
+- Teacher:
+    priority: 5

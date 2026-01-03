@@ -1,0 +1,15 @@
+name: default
+permissions:
+- griefprevention.trapped:
+    value: false
+    context:
+      world:
+      - hubworld
+      - jailworld
+- skinsrestorer.*:
+    value: false
+- multiverse.core.list.who
+- multiverse.core.list.worlds
+- skinsrestorer.command.gui
+parents:
+- user

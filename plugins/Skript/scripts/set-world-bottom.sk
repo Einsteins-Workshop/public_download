@@ -1,0 +1,3 @@
+# Override BOTTOM_LAYER value. (See disable-falling-into-void.sk in base-data aka minecraft-static)
+on Skript start:
+  set {BOTTOM_LAYER} to 0

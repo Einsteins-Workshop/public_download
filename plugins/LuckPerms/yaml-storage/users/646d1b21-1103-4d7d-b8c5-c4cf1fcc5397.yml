@@ -1,0 +1,7 @@
+uuid: 646d1b21-1103-4d7d-b8c5-c4cf1fcc5397
+name: AlopexPalefox
+primary-group: default
+permissions:
+- minecraft.*
+parents:
+- admin

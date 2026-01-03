@@ -1,0 +1,44 @@
+name: admin
+permissions:
+- mv.bypass.gamemode.*:
+    value: false
+- mv.bypass.playerlimit.*
+- griefprevention.admin.*
+- griefprevention.user.*
+- armoredelytra.*
+- autopickup.*
+- bettersleeping.*
+- bukkit.*
+- chatcontrol.*
+- dynmap.*
+- holograms.*
+- luckperms.*
+- minecraft.*
+- multiverse.*
+- petmaster.*
+- plugman.*
+- skinsrestorer.*
+- worldborder.*
+- autopickup.admin
+- autopickup.admin.notifyupdate
+- autopickup.pickup.entities
+- autopickup.pickup.mined
+- autopickup.pickup.mined.autosmelt
+- chatcontrol
+- chatcontrol.broadcaster
+- chatcontrol.bypass
+- chatcontrol.commands
+- chatcontrol.notify
+- craftbukkit
+- displayname.Administrator
+- griefprevention.deleteclaims
+- luckperms.autoop
+- op
+- tg.operator
+- tg.user
+- weight.10
+parents:
+- user
+prefixes:
+- Admin:
+    priority: 10

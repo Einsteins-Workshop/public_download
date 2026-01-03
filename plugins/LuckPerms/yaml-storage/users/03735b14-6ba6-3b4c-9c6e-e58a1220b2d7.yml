@@ -1,0 +1,7 @@
+uuid: 03735b14-6ba6-3b4c-9c6e-e58a1220b2d7
+name: EinsteinJosh
+primary-group: admin
+permissions:
+- luckperms.*
+parents:
+- admin

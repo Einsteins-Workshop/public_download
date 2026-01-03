@@ -1,0 +1,74 @@
+[
+  {
+    "uuid": "018fb63b-4481-324d-adf1-6e79a78d288c",
+    "name": "EinsteinMC_T3",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "c35228dd-9c43-41c2-baae-e6653f8dde69",
+    "name": "MaxT2",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "4ce812bd-4c4b-4a42-86b9-b22af8e2ba25",
+    "name": "EinsteinMC_T2",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "03735b14-6ba6-3b4c-9c6e-e58a1220b2d7",
+    "name": "EinsteinJosh",
+    "level": 4,
+    "bypassesPlayerLimit": true
+  },
+  {
+    "uuid": "83d68de3-dd50-4ae6-886a-c7e4718f8592",
+    "name": "EinsteinJosh",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "5a50325e-61d1-3dec-ad4a-b7565359424e",
+    "name": "EinsteinMC_T2",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "6a53244d-8bf4-310c-9ba0-5303f6a516ac",
+    "name": "EinsteinMC_T1",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "89de12f0-3012-3aad-a6a2-f5ee055427a4",
+    "name": "MaxT2",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "c0ca818e-ca4a-341b-af33-8c7bbe89555e",
+    "name": "EinsteinMC_T2",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "2d060121-9109-400c-99b4-2e591cf97abe",
+    "name": "EinsteinMC_T1",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "985ffd77-ba91-35c7-b23e-9b195ec563fa",
+    "name": "EinsteinMC_T1",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  },
+  {
+    "uuid": "06b02fbc-81e0-4009-a660-3ed48cba4fec",
+    "name": "Pigzzrule",
+    "level": 4,
+    "bypassesPlayerLimit": false
+  }
+]
